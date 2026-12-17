@@ -16,18 +16,18 @@
     var id = a.getAttribute("href").slice(1), t = id ? document.getElementById(id) : null;
     if (id && !t) return;
     e.preventDefault();
-    lenis.scrollTo(t || 0, { offset: t ? -88 : 0, duration: 1.2 });
+    lenis.scrollTo(t || 0, { offset: t ? -96 : 0, duration: 1.2 });
     if (history.pushState) history.pushState(null, "", id ? "#" + id : location.pathname + location.search);
   });
 
   // Hero: gentle staggered entrance
-  gsap.from([".hero-text > *", ".hero-visual > *"], { opacity: 0, y: 28, duration: 0.9, ease: "power3.out", stagger: 0.1, delay: 0.1, clearProps: "opacity,transform" });
+  gsap.from([".hero-text > *", ".arch", ".badge", ".note"], { opacity: 0, y: 28, duration: 0.9, ease: "power3.out", stagger: 0.1, delay: 0.1, clearProps: "opacity,transform" });
 
-  // Sections: soft fade-up, neighbours stagger
-  var items = gsap.utils.toArray(".stats > div, .block .label, .block .head, .cards .card, .about > *, .services > *, .block .small, .timeline > *, .contact > *, .block > h2, .path > li");
+  // Sections: soft fade-up, neighbours stagger. Cards are excluded so the filter can show/hide them freely.
+  var items = gsap.utils.toArray(".works-head, .about, .services h2, .services li, .path-sec > *, .path > li, .stats > div, .foot > *");
   gsap.set(items, { autoAlpha: 0, y: 30 });
   ScrollTrigger.batch(items, {
-    start: "top 90%", once: true,
+    start: "top 92%", once: true,
     onEnter: function (b) { gsap.to(b, { autoAlpha: 1, y: 0, duration: 0.85, ease: "power3.out", stagger: 0.08, overwrite: true, clearProps: "transform" }); }
   });
 
