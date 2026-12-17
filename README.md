@@ -1,6 +1,6 @@
 # Rania Ben Alaya — Minimal Portfolio
 
-A light, editorial, single-page portfolio: fixed sidebar, serif headings, and a print stylesheet so it can be saved as a PDF CV.
+A light, warm single-page portfolio inspired by modern designer portfolios: peach and lavender gradients, circular portrait with an availability card, pill buttons, project cards and a print stylesheet.
 
 **Live:** https://benalayarania.github.io/Portfolio-Minimal/
 
@@ -8,7 +8,7 @@ Companion to the interactive 3D version: https://benalayarania.github.io/My-port
 
 ## Stack
 
-HTML5 and CSS3 only (no JavaScript, no build step). Fonts: Newsreader and Work Sans from Google Fonts.
+HTML5 and CSS3 only (no JavaScript, no build step). Font: Plus Jakarta Sans from Google Fonts.
 
 ## Structure
 

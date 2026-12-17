@@ -4,97 +4,119 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rania Ben Alaya — Computer Engineer (IoT, AI, Web)</title>
-  <meta name="description" content="Minimal portfolio of Rania Ben Alaya, Computer Engineering graduate (IoT & Embedded Systems): full-stack web, AI automation and computer vision.">
+  <meta name="description" content="Light portfolio of Rania Ben Alaya, Computer Engineering graduate (IoT & Embedded Systems): full-stack web, AI automation and computer vision.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Work+Sans:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <a class="skip" href="#content">Skip to content</a>
-  <div class="layout">
-    <aside class="side">
-      <img class="photo" src="rania.jpg" width="572" height="687" alt="Portrait of Rania Ben Alaya, smiling, wearing a light grey hijab and a black blazer">
-      <h1>Rania Ben Alaya</h1>
-      <p class="role">Computer Engineer<br>IoT · AI · Web</p>
-      <p class="loc">Nabeul, Tunisia</p>
-      <nav aria-label="Sections">
-        <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <ul class="links">
-        <li><a href="mailto:raniabenalaaya@gmail.com">Email</a></li>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="mark" href="#home" aria-label="Rania Ben Alaya, home">RB<span>.</span></a>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#services">What I do</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="pill pill-ghost" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Hi, I'm<br><span class="accent">Rania Ben Alaya.</span></h1>
+        <p class="sub">Computer Engineer — <strong>IoT, AI &amp; web</strong>, based in Nabeul, Tunisia.</p>
+        <p class="intro">I build web applications, automations and connected systems. Graduated in 2026 from ISMAIK, with 18 months of freelance experience for international clients.</p>
+        <div class="cta">
+          <a class="pill pill-solid" href="#work">View my work <span aria-hidden="true">→</span></a>
+          <a class="pill pill-ghost" href="#about">About me</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-ring"><img src="rania.jpg" width="572" height="687" alt="Portrait of Rania Ben Alaya, smiling, wearing a light grey hijab and a black blazer"></div>
+        <aside class="glass" aria-label="Availability">
+          <p class="avail"><span class="dot" aria-hidden="true"></span> Open to work</p>
+          <p>Looking for a position or internship starting <strong>late January / early February 2027</strong>.</p>
+          <a class="glass-link" href="mailto:raniabenalaaya@gmail.com">raniabenalaaya@gmail.com <span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="At a glance">
+      <div><strong>18 months</strong><span>freelance full-stack &amp; AI automation</span></div>
+      <div><strong>3</strong><span>internships and roles in 2026</span></div>
+      <div><strong>6</strong><span>public projects with live demos or code</span></div>
+      <div><strong>4</strong><span>languages: AR, FR, EN, DE</span></div>
+    </section>
+
+    <section class="block" id="work">
+      <p class="label">Selected work</p>
+      <div class="head"><h2>Projects I can show you.</h2><p class="muted">Public code and live demos only. Other work is listed below.</p></div>
+      <ul class="cards">
+        <li class="card c-ai"><span class="tag">AI · Computer vision</span><div class="art" aria-hidden="true">DF</div><h3>Driver Fatigue Detection</h3><p>Webcam drowsiness detection from eye and mouth ratios and head tilt, with graded alerts. Python, OpenCV, MediaPipe.</p><a class="go" href="https://github.com/benalayarania/Driver-Fatigue-Detection-System" aria-label="Driver Fatigue Detection code on GitHub">Code <span aria-hidden="true">↗</span></a></li>
+        <li class="card c-web"><span class="tag">Web app</span><div class="art" aria-hidden="true">MC</div><h3>Medi-Care (demo)</h3><p>Simplified clinic manager: patients, appointments, records, billing, three roles, 11 unit tests. Separate from my graduation project.</p><a class="go" href="https://benalayarania.github.io/Medi-care/">Live demo <span aria-hidden="true">↗</span></a></li>
+        <li class="card c-web2"><span class="tag">Website</span><div class="art" aria-hidden="true">CW</div><h3>Coffee Website</h3><p>Responsive, accessible café site with tabbed menu, carousel, lightbox and a validated form.</p><a class="go" href="https://benalayarania.github.io/coffee-website/">Live demo <span aria-hidden="true">↗</span></a></li>
+        <li class="card c-tool"><span class="tag">Web app</span><div class="art" aria-hidden="true">MT</div><h3>Money-Track</h3><p>Income and expense tracker with category chart and dark mode; data stays in the browser.</p><a class="go" href="https://benalayarania.github.io/Money-Track/">Live demo <span aria-hidden="true">↗</span></a></li>
+        <li class="card c-ai"><span class="tag">Web app · 3D</span><div class="art" aria-hidden="true">TF</div><h3>TASKFOLIO</h3><p>Study and work planner with priorities, due dates, filters and themes. JavaScript, Three.js.</p><a class="go" href="https://benalayarania.github.io/To-do-list/">Live demo <span aria-hidden="true">↗</span></a></li>
+        <li class="card c-web2"><span class="tag">Front-end demo</span><div class="art" aria-hidden="true">TM</div><h3>THREADMARK</h3><p>Clothing store demo with category filters and a shopping bag. No checkout or backend.</p><a class="go" href="https://benalayarania.github.io/shop/">Live demo <span aria-hidden="true">↗</span></a></li>
+      </ul>
+      <p class="small"><strong>Other projects (code not public):</strong> Medi-Care graduation project (ISMAIK) · Credit card fraud detection · Real-time object detection · E-commerce website (Designet) · Real-time messaging app · Telegram AI expense tracker (n8n) · IoT communication aid (ISMAIK IoT Hackathon) · Face mask detection</p>
+    </section>
+
+    <section class="block about" id="about">
+      <div>
+        <p class="label">About</p>
+        <h2>Curious about how things connect.</h2>
+      </div>
+      <div>
+        <p>I studied Systems Computer Engineering (IoT and Embedded Systems) at ISMAIK and I'm now completing a Bachelor's in Computer Science online with the University of the People, on a full scholarship. I like projects where software meets the real world: web dashboards, automations with AI, computer vision and connected devices.</p>
+        <p>I'm currently a web developer intern at Cambridge Middle East in Qatar, and I took part in the BloomAI Challenge 2026 (phytoplankton biomass prediction and algal-bloom detection in satellite images).</p>
+      </div>
+    </section>
+
+    <section class="block" id="services">
+      <p class="label">What I do</p>
+      <h2>Four areas I work in.</h2>
+      <ul class="services">
+        <li><span class="ico i1" aria-hidden="true">&lt;/&gt;</span><h3>Web development</h3><p>React, Next.js, TypeScript, Node.js, PHP, REST APIs and MySQL.</p></li>
+        <li><span class="ico i2" aria-hidden="true">AI</span><h3>AI automation</h3><p>n8n workflows with the OpenAI and Anthropic APIs.</p></li>
+        <li><span class="ico i3" aria-hidden="true">IoT</span><h3>IoT &amp; embedded</h3><p>Arduino, Raspberry Pi, C++ and connected systems.</p></li>
+        <li><span class="ico i4" aria-hidden="true">CV</span><h3>Computer vision</h3><p>OpenCV and MediaPipe; machine-learning fundamentals.</p></li>
+      </ul>
+    </section>
+
+    <section class="block" id="experience">
+      <p class="label">Experience &amp; education</p>
+      <h2>The path so far.</h2>
+      <ol class="path">
+        <li><span class="when">Oct – Dec 2026</span><div><h3>Web Developer Intern</h3><p class="where">Cambridge Middle East, Qatar</p><p>Contributing to the development of the organization's new website.</p></div></li>
+        <li><span class="when">Jul – Aug 2026</span><div><h3>IoT Intern, then Web Development Intern</h3><p class="where">Designet, Tunisia</p><p>Worked on a smart irrigation system for public gardens and private homes; built an e-commerce website from scratch and worked on a real-time messaging application.</p></div></li>
+        <li><span class="when">2026</span><div><h3>Bachelor's in Systems Computer Engineering — IoT &amp; Embedded Systems</h3><p class="where">ISMAIK, Tunisia · graduated</p></div></li>
+        <li><span class="when">Jan 2025 – Jun 2026</span><div><h3>Freelance Web Developer &amp; AI Automation</h3><p class="where">Upwork &amp; Fiverr, remote</p><p>Built full-stack applications with React, Next.js, Node.js and TypeScript; integrated REST APIs and MySQL databases. Created n8n workflows with the OpenAI and Anthropic APIs; managed projects and client communication from planning to delivery.</p></div></li>
+        <li><span class="when">Expected 2028</span><div><h3>Bachelor's in Computer Science (online, full scholarship)</h3><p class="where">University of the People, USA</p></div></li>
+        <li><span class="when">2024</span><div><h3>Baccalaureate — Computer Science</h3><p class="where">Lycée Abdelaziz Al Khouja, Tunisia</p></div></li>
+      </ol>
+      <p class="small"><strong>Certifications &amp; courses:</strong> AWS Academy Graduate – Cloud Foundations · Google Analytics Certification · Claude AI Fluency for Students and AI Fluency for Students (Anthropic) · Python (Code Camp) · Data Cleaning with Python and SQL (DataCamp) · Introduction to Cybersecurity (Udemy) · Introduction to Big Data (University of Maryland) · <strong>Also:</strong> Youth Summit, Paris (2025)</p>
+      <p class="small"><strong>Languages:</strong> Arabic (native) · French B2 (TCF) · English B2 (EF SET) · German B1 (telc) · <strong>Tools:</strong> Git, GitHub, Agile methods, cybersecurity fundamentals, AWS Cloud Foundations</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Let's create something<br>amazing together.</h2>
+      <ul>
+        <li><a href="mailto:raniabenalaaya@gmail.com">raniabenalaaya@gmail.com</a></li>
         <li><a href="https://github.com/benalayarania" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="https://linkedin.com/in/rania-ben-alaya" target="_blank" rel="noopener">LinkedIn</a></li>
       </ul>
-    </aside>
+      <a class="pill pill-solid" href="mailto:raniabenalaaya@gmail.com">Send an email <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
 
-    <main id="content">
-      <section id="about">
-        <h2>About</h2>
-        <p class="lede">I build web applications, automations and connected systems.</p>
-        <p>I graduated in 2026 in Systems Computer Engineering (IoT and Embedded Systems) at ISMAIK. I have 18 months of freelance full-stack and AI-automation work for international clients, and I'm currently a web developer intern at Cambridge Middle East in Qatar. I'm looking for a position or internship starting late January / early February 2027 in software development, AI automation or IoT.</p>
-      </section>
-
-      <section id="work">
-        <h2>Selected work</h2>
-        <ul class="rows">
-          <li><div><h3>Driver Fatigue Detection</h3><p>Real-time drowsiness detection from a webcam using eye and mouth aspect ratios and head tilt, with graded alerts. Python, OpenCV, MediaPipe. Educational project, not a certified safety system.</p></div><p class="meta"><a href="https://github.com/benalayarania/Driver-Fatigue-Detection-System">Code</a></p></li>
-          <li><div><h3>Medi-Care (demo)</h3><p>Simplified front-end demo of a clinic manager: patients, appointments with conflict detection, records and billing, with three roles and 11 unit tests. The graduation project it relates to (graded “Excellent”) is not public.</p></div><p class="meta"><a href="https://benalayarania.github.io/Medi-care/">Live</a> · <a href="https://github.com/benalayarania/Medi-care">Code</a></p></li>
-          <li><div><h3>Coffee Website</h3><p>Responsive, accessible café site: tabbed menu, carousel, lightbox, validated form. HTML, CSS, JavaScript.</p></div><p class="meta"><a href="https://benalayarania.github.io/coffee-website/">Live</a> · <a href="https://github.com/benalayarania/coffee-website">Code</a></p></li>
-          <li><div><h3>Money-Track</h3><p>Income and expense tracker with category chart and dark mode; data stays in the browser.</p></div><p class="meta"><a href="https://benalayarania.github.io/Money-Track/">Live</a> · <a href="https://github.com/benalayarania/Money-Track">Code</a></p></li>
-          <li><div><h3>TASKFOLIO</h3><p>Study and work planner with priorities, due dates, filters and themes. JavaScript, Three.js.</p></div><p class="meta"><a href="https://benalayarania.github.io/To-do-list/">Live</a> · <a href="https://github.com/benalayarania/To-do-list">Code</a></p></li>
-          <li><div><h3>THREADMARK</h3><p>Clothing store front-end demo with filters and a shopping bag; no checkout or backend.</p></div><p class="meta"><a href="https://benalayarania.github.io/shop/">Live</a> · <a href="https://github.com/benalayarania/shop">Code</a></p></li>
-        </ul>
-        <h3 class="sub">Other projects (code not public)</h3>
-        <p class="small">Medi-Care graduation project (ISMAIK) · Credit card fraud detection (Dec 2026) · Real-time object detection · E-commerce website (Designet, Jul 2026) · Real-time messaging application (2025) · Telegram AI expense tracker, n8n (2026) · IoT communication aid, ISMAIK IoT Hackathon (2026) · Face mask detection (2024)</p>
-      </section>
-
-      <section id="experience">
-        <h2>Experience</h2>
-        <ul class="rows">
-          <li><div><h3>Web Developer Intern</h3><p>Cambridge Middle East, Qatar. Contributing to the development of the organization's new website.</p></div><p class="meta">Oct – Dec 2026</p></li>
-          <li><div><h3>IoT Intern, then Web Development Intern</h3><p>Designet, Tunisia. Worked on a smart irrigation system for public gardens and private homes; built an e-commerce website from scratch and worked on a real-time messaging application.</p></div><p class="meta">Jul – Aug 2026</p></li>
-          <li><div><h3>Freelance Web Developer &amp; AI Automation</h3><p>Upwork &amp; Fiverr, remote. Built full-stack applications with React, Next.js, Node.js and TypeScript; integrated REST APIs and MySQL databases. Created n8n workflows with the OpenAI and Anthropic APIs; managed projects and client communication from planning to delivery.</p></div><p class="meta">Jan 2025 – Jun 2026</p></li>
-        </ul>
-      </section>
-
-      <section id="education">
-        <h2>Education &amp; certifications</h2>
-        <ul class="rows">
-          <li><div><h3>Bachelor's in Systems Computer Engineering, IoT &amp; Embedded Systems</h3><p>ISMAIK, Tunisia. Graduated.</p></div><p class="meta">2026</p></li>
-          <li><div><h3>Bachelor's in Computer Science (online, full scholarship)</h3><p>University of the People, USA.</p></div><p class="meta">Expected 2028</p></li>
-          <li><div><h3>Baccalaureate, Computer Science</h3><p>Lycée Abdelaziz Al Khouja, Tunisia.</p></div><p class="meta">2024</p></li>
-        </ul>
-        <p class="small">AWS Academy Graduate – Cloud Foundations · Google Analytics Certification · Claude AI Fluency for Students and AI Fluency for Students (Anthropic) · Python (Code Camp) · Data Cleaning with Python and SQL (DataCamp) · Introduction to Cybersecurity (Udemy) · Introduction to Big Data (University of Maryland)</p>
-        <p class="small"><strong>Activities:</strong> BloomAI Challenge 2026, ISMAI Kairouan (Kaggle challenges on phytoplankton biomass prediction and algal-bloom detection in Sentinel-3 images) · Youth Summit, Paris (2025)</p>
-      </section>
-
-      <section id="skills">
-        <h2>Skills</h2>
-        <dl class="skills">
-          <div><dt>Front-end</dt><dd>React.js, Next.js, TypeScript, JavaScript ES6+, HTML5, CSS3</dd></div>
-          <div><dt>Back-end</dt><dd>Node.js, Express.js, PHP, Python, Java, C#, REST APIs</dd></div>
-          <div><dt>Databases</dt><dd>MySQL, SQL</dd></div>
-          <div><dt>AI &amp; automation</dt><dd>OpenAI API, Anthropic API, n8n, OpenCV, machine learning</dd></div>
-          <div><dt>IoT &amp; embedded</dt><dd>Arduino, Raspberry Pi, C++, connected systems</dd></div>
-          <div><dt>Cloud &amp; tools</dt><dd>AWS Cloud Foundations, Git, GitHub, Agile, cybersecurity fundamentals</dd></div>
-          <div><dt>Languages</dt><dd>Arabic (native), French B2, English B2, German B1</dd></div>
-        </dl>
-      </section>
-
-      <section id="contact">
-        <h2>Contact</h2>
-        <p class="lede">Let's talk.</p>
-        <p><a href="mailto:raniabenalaaya@gmail.com">raniabenalaaya@gmail.com</a><br><a href="https://github.com/benalayarania" target="_blank" rel="noopener">github.com/benalayarania</a><br><a href="https://linkedin.com/in/rania-ben-alaya" target="_blank" rel="noopener">linkedin.com/in/rania-ben-alaya</a></p>
-      </section>
-
-      <footer><p>© 2026 Rania Ben Alaya · <a href="https://benalayarania.github.io/My-portfolio/">Interactive 3D version</a></p></footer>
-    </main>
-  </div>
+  <footer class="foot"><p>© 2026 Rania Ben Alaya · <a href="https://benalayarania.github.io/My-portfolio/">See the interactive 3D version</a></p></footer>
 </body>
 </html>
