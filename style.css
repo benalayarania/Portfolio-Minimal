@@ -172,3 +172,6 @@ html.lenis, html.lenis body { height: auto; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* 44px minimum touch targets */
+.mark, .note a, .foot li > a:not(.social a) { min-height: 44px; display: inline-flex; align-items: center; }
