@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -20,6 +20,7 @@
       <a href="#about">About</a>
       <a href="#services">What I do</a>
       <a href="#experience">Experience</a>
+      <a href="#reviews">Reviews</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="pill pill-peach" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
@@ -106,6 +107,37 @@
       <p class="small"><strong>Languages:</strong> Arabic (native) · French B2 (TCF) · English B2 (EF SET) · German B1 (telc) · <strong>Tools:</strong> Git, GitHub, Agile methods, cybersecurity fundamentals, AWS Cloud Foundations</p>
     </section>
 
+    <section class="reviews" id="reviews">
+      <p class="label">Client reviews</p>
+      <h2>Worked with me?</h2>
+      <p class="muted">Leave a review below. Reviews are checked by Rania and appear here once approved.</p>
+      <p class="rv-summary" id="rvSummary" hidden></p>
+      <ul class="rv-list" id="rvList" aria-label="Published client reviews"></ul>
+      <p class="rv-empty" id="rvEmpty">No reviews published yet. Yours could be the first.</p>
+      <form class="rv-form" id="rvForm" novalidate>
+        <h3>Leave a review</h3>
+        <div class="rv-row">
+          <div class="rv-field"><label for="rvName">Your name <span aria-hidden="true">*</span></label><input id="rvName" autocomplete="name" maxlength="60" required></div>
+          <div class="rv-field"><label for="rvRole">Role / company (optional)</label><input id="rvRole" autocomplete="organization-title" maxlength="80"></div>
+        </div>
+        <fieldset class="rv-rating"><legend>Rating <span aria-hidden="true">*</span></legend>
+          <div class="rv-stars-in">
+            <input type="radio" name="rating" id="rv5" value="5"><label for="rv5"><span class="sr">5 stars</span><span aria-hidden="true">★</span></label>
+            <input type="radio" name="rating" id="rv4" value="4"><label for="rv4"><span class="sr">4 stars</span><span aria-hidden="true">★</span></label>
+            <input type="radio" name="rating" id="rv3" value="3"><label for="rv3"><span class="sr">3 stars</span><span aria-hidden="true">★</span></label>
+            <input type="radio" name="rating" id="rv2" value="2"><label for="rv2"><span class="sr">2 stars</span><span aria-hidden="true">★</span></label>
+            <input type="radio" name="rating" id="rv1" value="1"><label for="rv1"><span class="sr">1 star</span><span aria-hidden="true">★</span></label>
+          </div>
+        </fieldset>
+        <div class="rv-field"><label for="rvText">Your review <span aria-hidden="true">*</span></label><textarea id="rvText" rows="5" maxlength="600" required></textarea><span class="rv-count" id="rvCount">0 / 600</span></div>
+        <label class="rv-check"><input type="checkbox" id="rvConsent"> <span>I agree that Rania may publish my name and review on this page.</span></label>
+        <div class="rv-err" id="rvErr" role="alert"></div>
+        <button class="rv-submit" type="submit">Prepare my review email</button>
+        <p class="rv-note" id="rvStatus" role="status">This opens your email app with the review ready to send. Nothing is stored on this page; reviews are checked before they are published.</p>
+      </form>
+
+    </section>
+
     <section class="stats" aria-label="At a glance">
       <div><strong><span data-count="18">18</span> months</strong><span>freelance full-stack &amp; AI automation</span></div>
       <div><strong data-count="3">3</strong><span>internships and roles in 2026</span></div>
@@ -139,6 +171,7 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" integrity="sha384-tKsJDT6PlUI0pSBt9/sBKJluKgA19/a6mBrDsZaXotLB4ZYfMGM6xt6/WgGpYhTm" crossorigin="anonymous" defer></script>
   <script src="filters.js?v=6" defer></script>
+  <script src="reviews.js?v=9" defer></script>
   <script src="motion.js?v=6" defer></script>
 </body>
 </html>
