@@ -24,7 +24,7 @@
   gsap.from([".hero-text > *", ".arch", ".badge", ".note"], { opacity: 0, y: 28, duration: 0.9, ease: "power3.out", stagger: 0.1, delay: 0.1, clearProps: "opacity,transform" });
 
   // Sections: soft fade-up, neighbours stagger. Cards are excluded so the filter can show/hide them freely.
-  var items = gsap.utils.toArray(".works-head, .about, .services h2, .services li, .path-sec > *, .path > li, .stats > div, .foot > *");
+  var items = gsap.utils.toArray(".works-head, .about, .services h2, .services li, .path-sec > *, .path > li, .stats > div, .reviews > *, .foot > *");
   gsap.set(items, { autoAlpha: 0, y: 30 });
   ScrollTrigger.batch(items, {
     start: "top 92%", once: true,
