@@ -30,7 +30,7 @@ Content comes from my CV and public repositories.
 
 ## Screenshots and motion
 
-- Project cards use real screenshots of the live sites (`img/`); Driver Fatigue is a Python desktop app, so it keeps a lettered tile instead of a fake preview.
+- Project cards use real screenshots of the live sites (`img/`). Driver Fatigue is a Python desktop app; its picture shows the app's built-in simulation.
 - Smooth scrolling uses [Lenis](https://github.com/darkroomengineering/lenis) driven by the [GSAP](https://gsap.com/) ticker, with ScrollTrigger fade-ups and count-up numbers in the stats strip. Libraries are pinned and loaded with Subresource Integrity hashes. Everything is skipped under `prefers-reduced-motion` or if the libraries fail to load.
 
 
