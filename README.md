@@ -33,3 +33,7 @@ Content comes from my CV and public repositories.
 - Project cards use real screenshots of the live sites (`img/`); Driver Fatigue is a Python desktop app, so it keeps a lettered tile instead of a fake preview.
 - Smooth scrolling uses [Lenis](https://github.com/darkroomengineering/lenis) driven by the [GSAP](https://gsap.com/) ticker, with ScrollTrigger fade-ups and count-up numbers in the stats strip. Libraries are pinned and loaded with Subresource Integrity hashes. Everything is skipped under `prefers-reduced-motion` or if the libraries fail to load.
 
+
+## Design
+
+Cream, deep teal, peach and yellow palette with a serif display headline (Playfair Display), a script accent (Dancing Script) and Plus Jakarta Sans for body text. Layout: hero with arch portrait, a dark teal "Selected Works" panel with filter pills (All, Websites, Web apps, AI & IoT), About and What I Do, experience timeline, yellow stats band and a teal footer. Text contrast was checked against WCAG AA (4.5:1) for every text/background pair.
