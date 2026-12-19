@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap">
-  <link rel="stylesheet" href="style.css?v=30">
+  <link rel="stylesheet" href="style.css?v=31">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -33,7 +33,7 @@
   </header>
 
   <main id="main">
-    <!-- HERO: cursor-tracking portrait (portrait.js). For an AI avatar clip instead of the photo, add data-sprite="img/sheet.webp" data-frames="33" or data-video="img/clip.mp4" to .portrait-stage (see README). -->
+    <!-- HERO: illustrated avatar whose head and eyes follow the cursor (portrait.js). For an AI avatar clip instead, add data-sprite="img/sheet.webp" data-frames="33" or data-video="img/clip.mp4" to .portrait-stage (see README). -->
     <section class="hero" id="home" aria-labelledby="heroTitle">
       <div class="hero-copy">
         <p class="eyebrow"><span class="live" aria-hidden="true"></span>Open to work · ready to start immediately</p>
@@ -50,7 +50,54 @@
         <div class="window">
           <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>rania.dev · looking around</span></div>
           <div class="portrait-stage">
-            <img src="rania.jpg" width="1145" height="1373" alt="Portrait of Rania Ben Alaya, smiling, wearing a light grey hijab and a black blazer">
+            <svg class="avatar" viewBox="0 0 400 400" role="img" aria-label="Illustrated avatar of Rania Ben Alaya, smiling, in a light grey hijab and a black blazer">
+              <defs>
+                <radialGradient id="avBg" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fde8dc"/><stop offset="1" stop-color="#f6cdb9"/></radialGradient>
+                <radialGradient id="avSkin" cx="42%" cy="34%" r="70%"><stop offset="0" stop-color="#f4c7a6"/><stop offset=".7" stop-color="#e5ac86"/><stop offset="1" stop-color="#d39572"/></radialGradient>
+                <radialGradient id="avScarf" cx="40%" cy="28%" r="80%"><stop offset="0" stop-color="#f7f6f4"/><stop offset=".65" stop-color="#e4e1dd"/><stop offset="1" stop-color="#c9c4be"/></radialGradient>
+                <linearGradient id="avBlazer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34313a"/><stop offset="1" stop-color="#151318"/></linearGradient>
+              </defs>
+              <circle cx="200" cy="215" r="178" fill="url(#avBg)"/>
+              <g class="av-body">
+                <path d="M34 400 C42 316 108 282 200 280 C292 282 358 316 366 400 Z" fill="url(#avBlazer)"/>
+                <path d="M152 290 L200 358 L182 400 L118 400 Z" fill="#242128"/>
+                <path d="M248 290 L200 358 L218 400 L282 400 Z" fill="#242128"/>
+                <path d="M170 294 L200 350 L230 294 Z" fill="#fbf8f4"/>
+                <path d="M108 206 C96 290 148 330 200 338 C252 330 304 290 292 206 Z" fill="url(#avScarf)"/>
+                <path d="M140 300 C170 318 230 318 262 296" fill="none" stroke="#d2cdc7" stroke-width="3" stroke-linecap="round"/>
+                <path d="M150 318 C178 334 226 332 252 316" fill="none" stroke="#d6d1cb" stroke-width="2.5" stroke-linecap="round"/>
+              </g>
+              <g class="av-head">
+                <ellipse cx="200" cy="168" rx="114" ry="126" fill="url(#avScarf)"/>
+                <path d="M118 120 C150 64 250 64 282 120" fill="none" stroke="#d9d5d0" stroke-width="3" stroke-linecap="round"/>
+                <g class="av-rim">
+                  <ellipse cx="200" cy="184" rx="76" ry="90" fill="#efece8"/>
+                  <ellipse cx="200" cy="186" rx="69" ry="83" fill="url(#avSkin)"/>
+                </g>
+                <g class="av-face">
+                  <ellipse cx="160" cy="218" rx="15" ry="9" fill="#ef8f7c" opacity=".35"/>
+                  <ellipse cx="240" cy="218" rx="15" ry="9" fill="#ef8f7c" opacity=".35"/>
+                  <path d="M154 158 Q170 147 188 154" fill="none" stroke="#3b2a20" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M212 154 Q230 147 246 158" fill="none" stroke="#3b2a20" stroke-width="5" stroke-linecap="round"/>
+                  <g class="av-eye">
+                    <ellipse cx="172" cy="184" rx="15.5" ry="13" fill="#fff"/>
+                    <g class="av-pupil"><circle cx="172" cy="185" r="9.5" fill="#5a3522"/><circle cx="172" cy="185" r="5" fill="#1f130c"/><circle cx="175.5" cy="181.5" r="3" fill="#fff"/><circle cx="169" cy="188.5" r="1.3" fill="#fff" opacity=".7"/></g>
+                    <ellipse class="av-lid" cx="172" cy="184" rx="17" ry="14" fill="#e6ad87"/>
+                    <path d="M155 180 Q172 164 189 180" fill="none" stroke="#2a1a12" stroke-width="3" stroke-linecap="round"/>
+                  </g>
+                  <g class="av-eye">
+                    <ellipse cx="228" cy="184" rx="15.5" ry="13" fill="#fff"/>
+                    <g class="av-pupil"><circle cx="228" cy="185" r="9.5" fill="#5a3522"/><circle cx="228" cy="185" r="5" fill="#1f130c"/><circle cx="231.5" cy="181.5" r="3" fill="#fff"/><circle cx="225" cy="188.5" r="1.3" fill="#fff" opacity=".7"/></g>
+                    <ellipse class="av-lid" cx="228" cy="184" rx="17" ry="14" fill="#e6ad87"/>
+                    <path d="M211 180 Q228 164 245 180" fill="none" stroke="#2a1a12" stroke-width="3" stroke-linecap="round"/>
+                  </g>
+                  <path d="M200 190 Q193 208 202 212" fill="none" stroke="#c4866a" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M171 225 Q200 260 229 225 Q200 234 171 225 Z" fill="#b9524d"/>
+                  <path d="M177 228 Q200 243 223 228 Q200 234 177 228 Z" fill="#fff"/>
+                  <path d="M171 225 Q200 234 229 225" fill="none" stroke="#a8443f" stroke-width="2" stroke-linecap="round"/>
+                </g>
+              </g>
+            </svg>
           </div>
           <div class="look" aria-hidden="true"><span data-dir="left">Left</span><span data-dir="center" class="on">Center</span><span data-dir="right">Right</span></div>
         </div>
@@ -200,7 +247,7 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" integrity="sha384-tKsJDT6PlUI0pSBt9/sBKJluKgA19/a6mBrDsZaXotLB4ZYfMGM6xt6/WgGpYhTm" crossorigin="anonymous" defer></script>
-  <script src="portrait.js?v=1" defer></script>
+  <script src="portrait.js?v=2" defer></script>
   <script src="fx.js?v=2" defer></script>
   <script src="filters.js?v=7" defer></script>
   <script src="reviews.js?v=9" defer></script>
