@@ -45,9 +45,9 @@ The cursor then picks the frame. The site-wide cursor ring only appears on fine 
 
 ## Design
 
-- Warm cream background (#F7F1EA) with a coral accent (#B5482A), paper grain, glass cards and serif display type.
+- Pink and black palette: blush background (#FDEEF3), black type and buttons (#0F0D0E), deep pink accent (#C2185B), with black blocks for the technologies band, stats and footer. Paper grain, glass cards and serif display type.
 - Bento grid: the first visible project is shown wide; cards tilt in 3D and show a spotlight under the pointer (fine pointers only).
-- Text contrast checked against WCAG AA: body text 16.5:1, muted text 6.1:1, coral text 4.9:1 on the background; white on coral buttons 5.3:1.
+- Text contrast checked against WCAG AA: body text 17.6:1, muted text 7.4:1, pink text 5.2:1 on the background; white on pink 5.9:1; pink on black 7.2:1.
 - Keyboard: skip link, visible focus rings, 44 px minimum touch targets. All motion is skipped under `prefers-reduced-motion`, and the page is complete if the animation libraries fail to load.
 - Project cards use real screenshots of the live sites. Driver Fatigue is a Python desktop app; its picture shows the app's built-in simulation.
 
