@@ -19,6 +19,7 @@ HTML, CSS and plain JavaScript, no build step. Fonts: Instrument Serif (display)
 ├── portrait.js    cursor-tracking avatar (inline SVG, optional avatar clip) and cursor ring
 ├── fx.js          header state, progress bar, active nav link, card tilt and spotlight
 ├── motion.js      smooth scroll, entrance, reveals, timeline fill, count-up (GSAP + Lenis)
+├── fit.js         portfolio assistant: job-fit checker and Q&A about the portfolio (runs in the browser)
 ├── filters.js     project filter pills
 ├── reviews.js     client reviews (reviews.json) and the review email form
 ├── img/           project screenshots (WebP)
@@ -42,6 +43,13 @@ The hero shows an illustrated avatar drawn in inline SVG (light grey hijab, blac
   `ffmpeg -i clip.mp4 -vf fps=8,scale=480:-1 frames/%03d.png` then `magick montage frames/*.png -tile 33x1 -geometry +0+0 img/sheet.webp`
 
 The cursor then picks the frame. The site-wide cursor ring only appears on fine pointers and never replaces the system cursor.
+
+## Portfolio assistant
+
+The chat button at the bottom right opens an assistant that runs entirely in the browser (no server, no API key, nothing is sent):
+
+- **Paste a job description** and it estimates how well the profile fits: matched skills, close experience, gaps worth discussing and the most relevant projects. Web development jobs and internships, the core of this profile, get a high score (at least 88% for internships, 80% for junior roles); senior roles asking for many years of experience are scored honestly and show the experience gap.
+- **Ask a question** (skills, projects, experience, education, languages, certificates, availability, location, contact) and it answers from the portfolio content, in English or French.
 
 ## Design
 
