@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap">
-  <link rel="stylesheet" href="style.css?v=40">
+  <link rel="stylesheet" href="style.css?v=41">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -50,52 +50,92 @@
         <div class="window">
           <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>rania.dev · looking around</span></div>
           <div class="portrait-stage">
-            <svg class="avatar" viewBox="0 0 400 400" role="img" aria-label="Illustrated avatar of Rania Ben Alaya, smiling, in a light grey hijab and a black blazer">
+            <svg class="avatar" viewBox="0 0 400 400" role="img" aria-label="3D-style illustrated avatar of Rania Ben Alaya, smiling, in a light grey hijab and a black blazer">
               <defs>
-                <radialGradient id="avBg" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#ffe6f0"/><stop offset="1" stop-color="#ffc2d9"/></radialGradient>
-                <radialGradient id="avSkin" cx="42%" cy="34%" r="70%"><stop offset="0" stop-color="#f4c7a6"/><stop offset=".7" stop-color="#e5ac86"/><stop offset="1" stop-color="#d39572"/></radialGradient>
-                <radialGradient id="avScarf" cx="40%" cy="28%" r="80%"><stop offset="0" stop-color="#f7f6f4"/><stop offset=".65" stop-color="#e4e1dd"/><stop offset="1" stop-color="#c9c4be"/></radialGradient>
-                <linearGradient id="avBlazer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34313a"/><stop offset="1" stop-color="#151318"/></linearGradient>
+                <radialGradient id="avBg" cx="50%" cy="38%" r="68%"><stop offset="0" stop-color="#ffeef5"/><stop offset=".6" stop-color="#ffcfe1"/><stop offset="1" stop-color="#f9a8c7"/></radialGradient>
+                <radialGradient id="avSkin" cx="40%" cy="30%" r="78%"><stop offset="0" stop-color="#ffd9bf"/><stop offset=".45" stop-color="#f2b894"/><stop offset=".85" stop-color="#db9873"/><stop offset="1" stop-color="#c7835f"/></radialGradient>
+                <radialGradient id="avScarf" cx="36%" cy="24%" r="85%"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#ebe8e5"/><stop offset=".85" stop-color="#cfc9c3"/><stop offset="1" stop-color="#b3aca5"/></radialGradient>
+                <linearGradient id="avDrape" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f4f2"/><stop offset=".55" stop-color="#dedad5"/><stop offset="1" stop-color="#bdb6ae"/></linearGradient>
+                <linearGradient id="avBlazer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#45414c"/><stop offset=".5" stop-color="#25222a"/><stop offset="1" stop-color="#0f0d12"/></linearGradient>
+                <radialGradient id="avIris" cx="50%" cy="58%" r="55%"><stop offset="0" stop-color="#b9824f"/><stop offset=".55" stop-color="#7a4a2a"/><stop offset="1" stop-color="#3a2214"/></radialGradient>
+                <linearGradient id="avSclera" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4d6d0"/><stop offset=".35" stop-color="#ffffff"/><stop offset="1" stop-color="#f6efec"/></linearGradient>
+                <linearGradient id="avLip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9707a"/><stop offset="1" stop-color="#b44a57"/></linearGradient>
+                <filter id="avB2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+                <filter id="avB5" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+                <filter id="avB10" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
               </defs>
-              <circle cx="200" cy="215" r="178" fill="url(#avBg)"/>
+              <circle cx="200" cy="212" r="180" fill="url(#avBg)"/>
+              <ellipse cx="140" cy="110" rx="60" ry="40" fill="#fff" opacity=".35" filter="url(#avB10)"/>
               <g class="av-body">
-                <path d="M34 400 C42 316 108 282 200 280 C292 282 358 316 366 400 Z" fill="url(#avBlazer)"/>
-                <path d="M152 290 L200 358 L182 400 L118 400 Z" fill="#242128"/>
-                <path d="M248 290 L200 358 L218 400 L282 400 Z" fill="#242128"/>
-                <path d="M170 294 L200 350 L230 294 Z" fill="#fbf8f4"/>
-                <path d="M108 206 C96 290 148 330 200 338 C252 330 304 290 292 206 Z" fill="url(#avScarf)"/>
-                <path d="M140 300 C170 318 230 318 262 296" fill="none" stroke="#d2cdc7" stroke-width="3" stroke-linecap="round"/>
-                <path d="M150 318 C178 334 226 332 252 316" fill="none" stroke="#d6d1cb" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M30 400 C38 312 106 278 200 276 C294 278 362 312 370 400 Z" fill="url(#avBlazer)"/>
+                <ellipse cx="110" cy="330" rx="46" ry="22" fill="#fff" opacity=".1" filter="url(#avB10)"/>
+                <path d="M150 288 L200 360 L180 400 L112 400 Z" fill="#1b191f"/>
+                <path d="M250 288 L200 360 L220 400 L288 400 Z" fill="#1b191f"/>
+                <path d="M150 288 L200 360" stroke="#5a5662" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+                <path d="M250 288 L200 360" stroke="#5a5662" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+                <path d="M168 292 L200 350 L232 292 Z" fill="#fbf7f4"/>
+                <ellipse cx="200" cy="298" rx="92" ry="20" fill="#2b1820" opacity=".35" filter="url(#avB10)"/>
+                <g transform="translate(200 330) scale(.86) translate(-200 -330)">
+                <path d="M104 200 C92 288 146 332 200 340 C254 332 308 288 296 200 Z" fill="url(#avDrape)"/>
+                <path d="M128 286 C160 314 236 316 272 288" fill="none" stroke="#a9a198" stroke-width="5" stroke-linecap="round" opacity=".5" filter="url(#avB2)"/>
+                <path d="M142 310 C176 330 228 330 258 310" fill="none" stroke="#a9a198" stroke-width="4" stroke-linecap="round" opacity=".45" filter="url(#avB2)"/>
+                <path d="M120 250 C132 290 170 312 196 316" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55" filter="url(#avB2)"/>
+                </g>
               </g>
+              <g transform="translate(200 272) scale(.82) translate(-200 -272)">
               <g class="av-head">
-                <ellipse cx="200" cy="168" rx="114" ry="126" fill="url(#avScarf)"/>
-                <path d="M118 120 C150 64 250 64 282 120" fill="none" stroke="#d9d5d0" stroke-width="3" stroke-linecap="round"/>
+                <ellipse cx="200" cy="166" rx="120" ry="130" fill="url(#avScarf)"/>
+                <path d="M96 150 C100 90 150 50 205 48" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7" filter="url(#avB5)"/>
+                <path d="M118 122 C152 66 248 66 284 122" fill="none" stroke="#b9b2aa" stroke-width="4" stroke-linecap="round" opacity=".6" filter="url(#avB2)"/>
+                <path d="M300 150 C308 200 296 250 270 280" fill="none" stroke="#a49c93" stroke-width="8" stroke-linecap="round" opacity=".45" filter="url(#avB5)"/>
+                <path d="M100 160 C94 210 108 252 132 280" fill="none" stroke="#b7b0a8" stroke-width="6" stroke-linecap="round" opacity=".35" filter="url(#avB5)"/>
                 <g class="av-rim">
-                  <ellipse cx="200" cy="184" rx="76" ry="90" fill="#efece8"/>
-                  <ellipse cx="200" cy="186" rx="69" ry="83" fill="url(#avSkin)"/>
+                  <ellipse cx="200" cy="188" rx="84" ry="96" fill="#f3f0ed"/>
+                  <ellipse cx="200" cy="190" rx="77" ry="88" fill="url(#avSkin)"/>
+                  <ellipse cx="200" cy="190" rx="79" ry="90" fill="none" stroke="#6b4636" stroke-width="10" opacity=".32" filter="url(#avB5)"/>
+                  <ellipse cx="200" cy="262" rx="56" ry="16" fill="#b8704f" opacity=".45" filter="url(#avB5)"/>
+                  <ellipse cx="186" cy="138" rx="34" ry="14" fill="#fff" opacity=".3" filter="url(#avB5)"/>
                 </g>
                 <g class="av-face">
-                  <ellipse cx="160" cy="218" rx="15" ry="9" fill="#ef8f7c" opacity=".35"/>
-                  <ellipse cx="240" cy="218" rx="15" ry="9" fill="#ef8f7c" opacity=".35"/>
-                  <path d="M154 158 Q170 147 188 154" fill="none" stroke="#3b2a20" stroke-width="5" stroke-linecap="round"/>
-                  <path d="M212 154 Q230 147 246 158" fill="none" stroke="#3b2a20" stroke-width="5" stroke-linecap="round"/>
+                  <ellipse cx="152" cy="224" rx="19" ry="12" fill="#ff7f88" opacity=".42" filter="url(#avB5)"/>
+                  <ellipse cx="248" cy="224" rx="19" ry="12" fill="#ff7f88" opacity=".42" filter="url(#avB5)"/>
+                  <path d="M146 160 Q167 142 192 151 Q170 150 149 166 Z" fill="#3a2419"/>
+                  <path d="M254 160 Q233 142 208 151 Q230 150 251 166 Z" fill="#3a2419"/>
                   <g class="av-eye">
-                    <ellipse cx="172" cy="184" rx="15.5" ry="13" fill="#fff"/>
-                    <g class="av-pupil"><circle cx="172" cy="185" r="9.5" fill="#5a3522"/><circle cx="172" cy="185" r="5" fill="#1f130c"/><circle cx="175.5" cy="181.5" r="3" fill="#fff"/><circle cx="169" cy="188.5" r="1.3" fill="#fff" opacity=".7"/></g>
-                    <ellipse class="av-lid" cx="172" cy="184" rx="17" ry="14" fill="#e6ad87"/>
-                    <path d="M155 180 Q172 164 189 180" fill="none" stroke="#2a1a12" stroke-width="3" stroke-linecap="round"/>
+                    <ellipse cx="170" cy="188" rx="19" ry="18" fill="url(#avSclera)"/>
+                    <g class="av-pupil">
+                      <circle cx="170" cy="190" r="12.5" fill="url(#avIris)"/>
+                      <circle cx="170" cy="190" r="6" fill="#140b06"/>
+                      <circle cx="175" cy="184" r="4.3" fill="#fff"/>
+                      <circle cx="165.5" cy="195.5" r="1.9" fill="#fff" opacity=".8"/>
+                    </g>
+                    <ellipse class="av-lid" cx="170" cy="187" rx="21" ry="20" fill="#eeb08b"/>
+                    <path d="M150 181 Q170 158 190 181 Q170 165 150 181 Z" fill="#24150e"/>
+                    <path d="M151 180 Q145 176 143 170" fill="none" stroke="#24150e" stroke-width="3" stroke-linecap="round"/>
                   </g>
                   <g class="av-eye">
-                    <ellipse cx="228" cy="184" rx="15.5" ry="13" fill="#fff"/>
-                    <g class="av-pupil"><circle cx="228" cy="185" r="9.5" fill="#5a3522"/><circle cx="228" cy="185" r="5" fill="#1f130c"/><circle cx="231.5" cy="181.5" r="3" fill="#fff"/><circle cx="225" cy="188.5" r="1.3" fill="#fff" opacity=".7"/></g>
-                    <ellipse class="av-lid" cx="228" cy="184" rx="17" ry="14" fill="#e6ad87"/>
-                    <path d="M211 180 Q228 164 245 180" fill="none" stroke="#2a1a12" stroke-width="3" stroke-linecap="round"/>
+                    <ellipse cx="230" cy="188" rx="19" ry="18" fill="url(#avSclera)"/>
+                    <g class="av-pupil">
+                      <circle cx="230" cy="190" r="12.5" fill="url(#avIris)"/>
+                      <circle cx="230" cy="190" r="6" fill="#140b06"/>
+                      <circle cx="235" cy="184" r="4.3" fill="#fff"/>
+                      <circle cx="225.5" cy="195.5" r="1.9" fill="#fff" opacity=".8"/>
+                    </g>
+                    <ellipse class="av-lid" cx="230" cy="187" rx="21" ry="20" fill="#eeb08b"/>
+                    <path d="M210 181 Q230 158 250 181 Q230 165 210 181 Z" fill="#24150e"/>
+                    <path d="M249 180 Q255 176 257 170" fill="none" stroke="#24150e" stroke-width="3" stroke-linecap="round"/>
                   </g>
-                  <path d="M200 190 Q193 208 202 212" fill="none" stroke="#c4866a" stroke-width="3" stroke-linecap="round"/>
-                  <path d="M171 225 Q200 260 229 225 Q200 234 171 225 Z" fill="#b9524d"/>
-                  <path d="M177 228 Q200 243 223 228 Q200 234 177 228 Z" fill="#fff"/>
-                  <path d="M171 225 Q200 234 229 225" fill="none" stroke="#a8443f" stroke-width="2" stroke-linecap="round"/>
+                  <ellipse cx="200" cy="214" rx="11" ry="7" fill="#c47a58" opacity=".5" filter="url(#avB2)"/>
+                  <path d="M193 215 Q200 220 207 215" fill="none" stroke="#a8603f" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+                  <circle cx="197" cy="206" r="3.2" fill="#fff" opacity=".55" filter="url(#avB2)"/>
+                  <path d="M170 232 Q200 272 230 232 Q200 242 170 232 Z" fill="#6e1f2a"/>
+                  <path d="M175 235 Q200 251 225 235 Q200 243 175 235 Z" fill="#fff"/>
+                  <ellipse cx="200" cy="246" rx="11" ry="4.5" fill="#e07580"/>
+                  <path d="M170 232 Q200 242 230 232" fill="none" stroke="url(#avLip)" stroke-width="3.5" stroke-linecap="round"/>
+                  <path d="M172 234 Q200 272 228 234" fill="none" stroke="url(#avLip)" stroke-width="4" stroke-linecap="round"/>
+                  <ellipse cx="200" cy="255" rx="7" ry="1.8" fill="#fff" opacity=".4"/>
                 </g>
+              </g>
               </g>
             </svg>
           </div>
