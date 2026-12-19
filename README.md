@@ -1,6 +1,6 @@
-# Rania Ben Alaya — Minimal Portfolio
+# Rania Ben Alaya — Portfolio
 
-A light, warm single-page portfolio inspired by modern designer portfolios: peach and lavender gradients, circular portrait with an availability card, pill buttons, project cards and a print stylesheet.
+A dark, cinematic single-page portfolio in the 2026 "3D website" style: a real-time 3D orb in the hero, glass surfaces, a bento grid of projects and scroll-driven motion.
 
 **Live:** https://benalayarania.github.io/Portfolio-Minimal/
 
@@ -8,16 +8,21 @@ Companion to the interactive 3D version: https://benalayarania.github.io/My-port
 
 ## Stack
 
-HTML5 and CSS3 only (no JavaScript, no build step). Font: Plus Jakarta Sans from Google Fonts.
+HTML, CSS and plain JavaScript, no build step. Fonts: Unbounded (display) and Plus Jakarta Sans (text) from Google Fonts. GSAP + ScrollTrigger and Lenis are pinned and loaded with Subresource Integrity hashes.
 
 ## Structure
 
 ```
 .
-├── index.html
-├── style.css
-├── rania.jpg
-└── README.md
+├── index.html     page content
+├── style.css      design system, layout, responsive and print styles
+├── scene.js       hero 3D orb (WebGL fragment shader)
+├── fx.js          header state, progress bar, active nav link, card tilt and spotlight
+├── motion.js      smooth scroll, entrance, reveals, timeline fill, count-up (GSAP + Lenis)
+├── filters.js     project filter pills
+├── reviews.js     client reviews (reviews.json) and the review email form
+├── img/           project screenshots (WebP)
+└── rania.jpg
 ```
 
 ## Run locally
@@ -26,14 +31,16 @@ HTML5 and CSS3 only (no JavaScript, no build step). Font: Plus Jakarta Sans from
 python -m http.server 8080
 ```
 
-Content comes from my CV and public repositories.
+## The 3D hero
 
-## Screenshots and motion
-
-- Project cards use real screenshots of the live sites (`img/`). Driver Fatigue is a Python desktop app; its picture shows the app's built-in simulation.
-- Smooth scrolling uses [Lenis](https://github.com/darkroomengineering/lenis) driven by the [GSAP](https://gsap.com/) ticker, with ScrollTrigger fade-ups and count-up numbers in the stats strip. Libraries are pinned and loaded with Subresource Integrity hashes. Everything is skipped under `prefers-reduced-motion` or if the libraries fail to load.
-
+`scene.js` draws a ray-marched, morphing violet orb with an orbiting ring of light in a single WebGL fragment shader, so no 3D library is downloaded. It follows the mouse, changes shape as the hero scrolls away, renders below native resolution, and pauses when the hero is off screen or the tab is hidden. With `prefers-reduced-motion` it draws one still frame; without WebGL a CSS sphere is shown instead.
 
 ## Design
 
-Cream, deep teal, peach and yellow palette with a serif display headline (Playfair Display), a script accent (Dancing Script) and Plus Jakarta Sans for body text. Layout: hero with arch portrait, a dark teal "Selected Works" panel with filter pills (All, Websites, Web apps, AI & IoT), About and What I Do, experience timeline, yellow stats band and a teal footer. Text contrast was checked against WCAG AA (4.5:1) for every text/background pair.
+- Near-black background (#07060C) with violet (#8B5CF6) and peach (#FFB38A) light, film grain and glass cards.
+- Bento grid: the first visible project is shown wide; cards tilt in 3D and show a spotlight under the pointer (fine pointers only).
+- Text contrast checked against WCAG AA: body text 16.9:1, muted text 8.1:1, violet labels 8.3:1 on the background.
+- Keyboard: skip link, visible focus rings, 44 px minimum touch targets. All motion is skipped under `prefers-reduced-motion`, and the page is complete if the animation libraries fail to load.
+- Project cards use real screenshots of the live sites. Driver Fatigue is a Python desktop app; its picture shows the app's built-in simulation.
+
+Content comes from my CV and public repositories.
