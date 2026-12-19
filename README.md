@@ -1,6 +1,6 @@
 # Rania Ben Alaya — Portfolio
 
-A light, warm single-page portfolio with a cursor-tracking hero: the portrait turns toward your cursor, a soft light follows it, and a cursor ring reacts to links. Glass surfaces, a bento grid of projects and scroll-driven motion.
+A light, warm single-page portfolio with a cursor-tracking hero: an illustrated avatar turns her head and eyes toward your cursor, a soft light follows it, and a cursor ring reacts to links. Glass surfaces, a bento grid of projects and scroll-driven motion.
 
 **Live:** https://benalayarania.github.io/Portfolio-Minimal/
 
@@ -16,7 +16,7 @@ HTML, CSS and plain JavaScript, no build step. Fonts: Instrument Serif (display)
 .
 ├── index.html     page content
 ├── style.css      design system, layout, responsive and print styles
-├── portrait.js    cursor-tracking portrait (2.5D WebGL photo, optional avatar clip) and cursor ring
+├── portrait.js    cursor-tracking avatar (inline SVG, optional avatar clip) and cursor ring
 ├── fx.js          header state, progress bar, active nav link, card tilt and spotlight
 ├── motion.js      smooth scroll, entrance, reveals, timeline fill, count-up (GSAP + Lenis)
 ├── filters.js     project filter pills
@@ -33,9 +33,9 @@ python -m http.server 8080
 
 ## The cursor-tracking hero
 
-`portrait.js` turns `rania.jpg` into a 2.5D scene in WebGL: an approximate depth map (head, face, scarf, shoulders) shifts each layer with the pointer, so the face turns toward the cursor, and the side facing the cursor catches a little light. A warm glow and the Left / Center / Right indicator follow the cursor too. On touch screens the portrait slowly looks around by itself; with `prefers-reduced-motion` nothing moves; without WebGL the plain photo is shown.
+The hero shows an illustrated avatar drawn in inline SVG (light grey hijab, black blazer). `portrait.js` tilts the head, shifts the face a little further than the head for a gentle 3D turn, points the eyes at the cursor and makes her blink now and then. A warm glow and the Left / Center / Right indicator follow the cursor too. On touch screens she slowly looks around by herself; with `prefers-reduced-motion` nothing moves.
 
-**Using an AI avatar clip instead (optional).** Generate a short clip of an avatar looking from left to right (for example in Google Flow from this photo), then either:
+**Using an AI avatar clip instead (optional).** Generate a short clip of an avatar looking from left to right (for example in Google Flow from `rania.jpg`), then either:
 
 - add it as a video: `<div class="portrait-stage" data-video="img/clip.mp4">`, or
 - turn it into a sprite sheet and add `data-sprite="img/sheet.webp" data-frames="33"`:
