@@ -31,13 +31,13 @@
   tl.from(".hero .eyebrow", { autoAlpha: 0, y: 20, duration: 0.8 })
     .from("h1 .l1, h1 .l2", { yPercent: 60, autoAlpha: 0, duration: 1.2, stagger: 0.12 }, "-=0.5")
     .from(".role, .intro, .cta", { autoAlpha: 0, y: 24, duration: 0.9, stagger: 0.08 }, "-=0.8")
-    .from(".id-card", { autoAlpha: 0, y: 30, scale: 0.96, duration: 1 }, "-=0.7")
+    .from(".portrait", { autoAlpha: 0, y: 40, scale: 0.96, duration: 1.1 }, "-=1")
     .from(".scroll-cue", { autoAlpha: 0, duration: 0.8 }, "-=0.5");
   tl.eventCallback("onComplete", function () { gsap.set(".hero *", { clearProps: "transform,opacity,visibility" }); });
 
-  // Hero copy drifts up and fades as you scroll away (depth effect over the 3D orb)
+  // Hero copy and portrait drift apart as you scroll away (depth effect)
   gsap.to(".hero-copy", { yPercent: -18, autoAlpha: 0.15, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
-  gsap.to("#orb, .orb-fallback", { scale: 1.12, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
+  gsap.to(".portrait", { yPercent: -10, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
 
   // Section reveals. Cards use a separate batch so the filter can show/hide them freely.
   var items = gsap.utils.toArray(".sec-head > *, .tile, .stats > div, .path > li, .extras > *, .rv-form, .foot > *:not(.foot-glow)");
