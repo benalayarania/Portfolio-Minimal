@@ -113,9 +113,12 @@ h1 .l2 { font-style: italic; color: var(--coral); }
 .window-bar i { width: 10px; height: 10px; border-radius: 50%; background: #f0b2a0; }
 .window-bar i:nth-child(2) { background: #f3d39a; } .window-bar i:nth-child(3) { background: #b9dcae; }
 .window-bar span { margin-left: auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .02em; }
-.portrait-stage { position: relative; aspect-ratio: 1 / 1; background: #fff; }
+.portrait-stage { position: relative; aspect-ratio: 1 / 1; background: #fff; overflow: hidden; }
 .portrait-stage img, .portrait-media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
-.portrait-stage.is-3d img, .portrait-stage.is-video img { visibility: hidden; }
+.avatar { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.portrait-stage.is-video .avatar { visibility: hidden; }
+.av-lid { transform-box: fill-box; transform-origin: 50% 0; transform: scaleY(0); transition: transform .07s ease-in; }
+.avatar.blink .av-lid { transform: scaleY(1); }
 .portrait-sprite { background-repeat: no-repeat; }
 .look { display: flex; justify-content: center; gap: .5rem; padding: .8rem; border-top: 1px solid var(--line); }
 .look span { padding: .35rem .9rem; border-radius: 999px; border: 1px solid var(--line-2); font-size: .82rem; font-weight: 600; color: var(--muted); transition: background-color .25s, color .25s, border-color .25s; }
