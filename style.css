@@ -175,9 +175,12 @@ h2 { font: 400 clamp(2.5rem, 6vw, 4.8rem)/1 var(--serif); letter-spacing: -.02em
 .meta { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; }
 .card h3 { font: 400 1.65rem/1.1 var(--serif); }
 .kind { font-size: .85rem; color: var(--coral); margin-top: .35rem; font-weight: 600; }
-.go { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; text-decoration: none; font-size: 1.1rem; color: var(--ink); background: var(--bg); border: 1px solid var(--line); transition: background-color .25s, color .25s, transform .35s var(--ease); }
+.go { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; text-decoration: none; font-size: 1.1rem; color: var(--ink); background: var(--bg); border: 1px solid var(--line); transition: background-color .25s, color .25s; }
+/* rotate the arrow only: a transform on .go would shrink its card-wide ::after link area */
+.go span { transition: transform .35s var(--ease); }
 .go::after { content: ""; position: absolute; inset: 0; z-index: 3; }
-.card:hover .go { background: var(--coral); color: #fff; border-color: var(--coral); transform: rotate(45deg); }
+.card:hover .go { background: var(--coral); color: #fff; border-color: var(--coral); }
+.card:hover .go span { transform: rotate(45deg); }
 .desc { font-size: .95rem; color: var(--muted); }
 .small { margin-top: 2rem; font-size: .92rem; color: var(--muted); }
 .small strong { color: var(--ink); }
@@ -341,6 +344,7 @@ h2 { font: 400 clamp(2.5rem, 6vw, 4.8rem)/1 var(--serif); letter-spacing: -.02em
   background: var(--paper); border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 40px 90px -30px rgba(90, 20, 50, .55);
   opacity: 0; transform: translateY(12px) scale(.98); transform-origin: bottom right; transition: opacity .2s, transform .25s var(--ease);
 }
+.fit-panel[hidden] { display: none; }
 .fit-panel.on { opacity: 1; transform: none; }
 .fit-head { display: flex; align-items: center; gap: .8rem; padding: .9rem 1rem; background: var(--ink); color: #fff8fb; }
 .fit-head h2 { font: 400 1.35rem/1.1 var(--serif); max-width: none; letter-spacing: 0; }
